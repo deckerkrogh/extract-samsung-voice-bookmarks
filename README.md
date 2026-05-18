@@ -7,7 +7,7 @@ To extract them:
 python3 extract_samsung_bookmarks audio_file.m4a
 ```
 
-Or if you are in a directory with multipe files:
+Or if you are in a directory with multiple files:
 ```
 python3 extract_samsung_bookmarks *
 ```
